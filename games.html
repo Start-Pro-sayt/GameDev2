@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Геймдев России 2020-х | Игры</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Дополнительные стили для изображений в модальном окне */
+    .modal-screenshot {
+      height: 200px;
+      overflow: hidden;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      margin: 1rem 0;
+    }
+    
+    .modal-screenshot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+    
+    .modal-screenshot img:hover {
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🎮 RU GameDev</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="studios.html">Студии</a></li>
+      <li><a href="trends.html">Тренды</a></li>
+      <li><a href="games.html" class="active">Игры</a></li>
+    </ul>
+    <div class="theme-switcher">
+      <button class="theme-btn" data-theme="default" title="Тёмная">🌙</button>
+      <button class="theme-btn" data-theme="light" title="Светлая">☀️</button>
+      <button class="theme-btn" data-theme="cyber" title="Киберпанк">⚡</button>
+      <button class="theme-btn" data-theme="vintage" title="Винтаж">🕰️</button>
+    </div>
+  </nav>
+
+  <header class="hero" style="min-height: 60vh;">
+    <div class="hero-content">
+      <h1>Знаковые игры</h1>
+      <p>Лучшие проекты российских разработчиков, выпущенные в 2020-х годах</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="cards-grid">
+      <!-- Игра 1 -->
+      <div class="card game-card" data-game="atomic-heart">
+        <div class="card-icon">❤️</div>
+        <h3>Atomic Heart</h3>
+        <p><strong>Mundfish</strong> | 2023 | Action/RPG</p>
+        <span class="game-tag">ПК / Консоли</span>
+      </div>
+
+      <!-- Игра 2 -->
+      <div class="card game-card" data-game="war-thunder">
+        <div class="card-icon">✈️</div>
+        <h3>War Thunder</h3>
+        <p><strong>Lesta Games</strong> | 2012+ | MMO Combat</p>
+        <span class="game-tag">Кроссплатформенная</span>
+      </div>
+
+      <!-- Игра 3 -->
+      <div class="card game-card" data-game="genshin-impact-ru">
+        <div class="card-icon">⚔️</div>
+        <h3>Локализация Genshin Impact</h3>
+        <p><strong>MY.GAMES</strong> | 2020 | Gacha RPG</p>
+        <span class="game-tag">Мобайл / ПК</span>
+      </div>
+
+      <!-- Игра 4 -->
+      <div class="card game-card" data-game="pathogen">
+        <div class="card-icon">🦠</div>
+        <h3>Pathogen</h3>
+        <p><strong>Ice-Pick Lodge</strong> | 2024 | Survival Horror</p>
+        <span class="game-tag">ПК</span>
+      </div>
+
+      <!-- Игра 5 -->
+      <div class="card game-card" data-game="eternium">
+        <div class="card-icon">💎</div>
+        <h3>Eternium</h3>
+        <p><strong>Belka Games</strong> | 2021 | Action RPG</p>
+        <span class="game-tag">Мобайл</span>
+      </div>
+
+      <!-- Игра 6 (бывшая 7) -->
+      <div class="card game-card" data-game="batora">
+        <div class="card-icon">🌪️</div>
+        <h3>Batora: Lost Haven</h3>
+        <p><strong>Stormind Games</strong> | 2022 | Action-Adventure</p>
+        <span class="game-tag">ПК / Консоли</span>
+      </div>
+    </div> <!-- Закрываю cards-grid -->
+  </section>
+
+  <!-- Модальное окно -->
+  <div id="gameModal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© Геймдев России 2020-х | Образовательный проект</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
